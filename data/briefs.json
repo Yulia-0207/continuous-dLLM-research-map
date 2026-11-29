@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T08:53:22.222756+00:00",
+  "generated_at": "2026-11-29T08:41:53.873419+00:00",
   "window_days": 30,
   "sources": [
     {
@@ -90,7 +90,7 @@
       "name": "nealchen2003/LangFlow",
       "url": "https://github.com/nealchen2003/LangFlow",
       "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "name": "patrickpynadath1/candi-diffusion",
@@ -334,30 +334,6 @@
       "title": "RangeSWA: Training-Free Length Extrapolation for Continuous Diffusion Language Models",
       "url": "https://arxiv.org/abs/2610.42084",
       "date": "2026-10-30T17:35:48Z",
-      "summary": "摘要关键词匹配：连续状态 / 表示、latent 或 flow，以及语言 / 文本生成。请打开原论文核查研究范围和方法。",
-      "reason": "新候选论文，尚未纳入已核实论文库；日期为 arXiv updated，非正式发表日期。",
-      "systems_signal": true,
-      "review_status": "unreviewed",
-      "source": "arXiv · continuous language diffusion / flow"
-    },
-    {
-      "id": "nealchen2003/LangFlow:commit:f39fc7995889df228c1763ddd8a4f177523a237f",
-      "kind": "github",
-      "title": "nealchen2003/LangFlow · [train] release training and evaluation code",
-      "url": "https://github.com/nealchen2003/LangFlow/commit/f39fc7995889df228c1763ddd8a4f177523a237f",
-      "date": "2026-10-30T04:57:00Z",
-      "summary": "Commit：代码活动不等于新论文或已验证的系统改进。",
-      "reason": "监测已收录连续 / 混合论文的官方仓库；单次最多 5 个 release、3 个 commit。",
-      "systems_signal": false,
-      "review_status": "unreviewed",
-      "source": "nealchen2003/LangFlow"
-    },
-    {
-      "id": "arxiv:2610.40847",
-      "kind": "paper",
-      "title": "The Generative Gap Between Speculative Drafter and Continuous Diffusion Language Model",
-      "url": "https://arxiv.org/abs/2610.40847",
-      "date": "2026-10-29T18:30:59Z",
       "summary": "摘要关键词匹配：连续状态 / 表示、latent 或 flow，以及语言 / 文本生成。请打开原论文核查研究范围和方法。",
       "reason": "新候选论文，尚未纳入已核实论文库；日期为 arXiv updated，非正式发表日期。",
       "systems_signal": true,

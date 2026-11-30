@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29T08:41:53.873419+00:00",
+  "generated_at": "2026-11-30T09:49:40.975251+00:00",
   "window_days": 30,
   "sources": [
     {
       "name": "arXiv · continuous language diffusion / flow",
       "url": "https://export.arxiv.org/api/query?search_query=%28all%3A%22diffusion%22+OR+all%3A%22flow+matching%22+OR+all%3A%22flow+map%22%29+AND+%28all%3A%22language%22+OR+all%3A%22text+generation%22%29+AND+%28all%3A%22continuous%22+OR+all%3A%22latent%22+OR+all%3A%22embedding%22+OR+all%3A%22bitstream%22%29&max_results=100&sortBy=lastUpdatedDate&sortOrder=descending",
       "status": "ok",
-      "count": 11
+      "count": 10
     },
     {
       "name": "ByteDance-Seed/Cola-DLM",
@@ -100,6 +100,18 @@
     }
   ],
   "items": [
+    {
+      "id": "arxiv:2611.36479",
+      "kind": "paper",
+      "title": "A Minimal Masked Diffusion Language Model as an Associative Memory",
+      "url": "https://arxiv.org/abs/2611.36479",
+      "date": "2026-11-26T17:57:11Z",
+      "summary": "摘要关键词匹配：连续状态 / 表示、latent 或 flow，以及语言 / 文本生成。请打开原论文核查研究范围和方法。",
+      "reason": "新候选论文，尚未纳入已核实论文库；日期为 arXiv updated，非正式发表日期。",
+      "systems_signal": true,
+      "review_status": "unreviewed",
+      "source": "arXiv · continuous language diffusion / flow"
+    },
     {
       "id": "MananAg007/posterior-refinement:commit:1bbe340b92afaf160b50cf699f4e3292dab4a373",
       "kind": "github",
@@ -325,18 +337,6 @@
       "summary": "摘要关键词匹配：连续状态 / 表示、latent 或 flow，以及语言 / 文本生成。请打开原论文核查研究范围和方法。",
       "reason": "新候选论文，尚未纳入已核实论文库；日期为 arXiv updated，非正式发表日期。",
       "systems_signal": false,
-      "review_status": "unreviewed",
-      "source": "arXiv · continuous language diffusion / flow"
-    },
-    {
-      "id": "arxiv:2610.42084",
-      "kind": "paper",
-      "title": "RangeSWA: Training-Free Length Extrapolation for Continuous Diffusion Language Models",
-      "url": "https://arxiv.org/abs/2610.42084",
-      "date": "2026-10-30T17:35:48Z",
-      "summary": "摘要关键词匹配：连续状态 / 表示、latent 或 flow，以及语言 / 文本生成。请打开原论文核查研究范围和方法。",
-      "reason": "新候选论文，尚未纳入已核实论文库；日期为 arXiv updated，非正式发表日期。",
-      "systems_signal": true,
       "review_status": "unreviewed",
       "source": "arXiv · continuous language diffusion / flow"
     }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:59:26.571447+00:00",
+  "generated_at": "2026-12-06T08:49:49.742089+00:00",
   "window_days": 30,
   "sources": [
     {
@@ -289,30 +289,6 @@
       "summary": "摘要关键词匹配：连续状态 / 表示、latent 或 flow，以及语言 / 文本生成。请打开原论文核查研究范围和方法。",
       "reason": "已收录论文的近期版本线索；日期为 arXiv updated，非正式发表日期。",
       "systems_signal": true,
-      "review_status": "unreviewed",
-      "source": "arXiv · continuous language diffusion / flow"
-    },
-    {
-      "id": "arxiv:2606.05558",
-      "kind": "paper",
-      "title": "Autoregressive Diffusion World Models for Off-Policy Evaluation of LLM Agents",
-      "url": "https://arxiv.org/abs/2606.05558",
-      "date": "2026-11-06T04:46:36Z",
-      "summary": "摘要关键词匹配：连续状态 / 表示、latent 或 flow，以及语言 / 文本生成。请打开原论文核查研究范围和方法。",
-      "reason": "新候选论文，尚未纳入已核实论文库；日期为 arXiv updated，非正式发表日期。",
-      "systems_signal": false,
-      "review_status": "unreviewed",
-      "source": "arXiv · continuous language diffusion / flow"
-    },
-    {
-      "id": "arxiv:2604.11748",
-      "kind": "paper",
-      "title": "LangFlow: Continuous Diffusion Rivals Discrete in Language Modeling",
-      "url": "https://arxiv.org/abs/2604.11748",
-      "date": "2026-11-05T22:09:09Z",
-      "summary": "摘要关键词匹配：连续状态 / 表示、latent 或 flow，以及语言 / 文本生成。请打开原论文核查研究范围和方法。",
-      "reason": "已收录论文的近期版本线索；日期为 arXiv updated，非正式发表日期。",
-      "systems_signal": false,
       "review_status": "unreviewed",
       "source": "arXiv · continuous language diffusion / flow"
     }

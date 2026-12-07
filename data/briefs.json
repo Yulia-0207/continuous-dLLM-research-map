@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:49:49.742089+00:00",
+  "generated_at": "2026-12-07T09:47:25.549856+00:00",
   "window_days": 30,
   "sources": [
     {
@@ -277,18 +277,6 @@
       "summary": "摘要关键词匹配：连续状态 / 表示、latent 或 flow，以及语言 / 文本生成。请打开原论文核查研究范围和方法。",
       "reason": "新候选论文，尚未纳入已核实论文库；日期为 arXiv updated，非正式发表日期。",
       "systems_signal": false,
-      "review_status": "unreviewed",
-      "source": "arXiv · continuous language diffusion / flow"
-    },
-    {
-      "id": "arxiv:2605.07013",
-      "kind": "paper",
-      "title": "CoBit: Language Modeling with Bitstream Diffusion",
-      "url": "https://arxiv.org/abs/2605.07013",
-      "date": "2026-11-06T16:59:55Z",
-      "summary": "摘要关键词匹配：连续状态 / 表示、latent 或 flow，以及语言 / 文本生成。请打开原论文核查研究范围和方法。",
-      "reason": "已收录论文的近期版本线索；日期为 arXiv updated，非正式发表日期。",
-      "systems_signal": true,
       "review_status": "unreviewed",
       "source": "arXiv · continuous language diffusion / flow"
     }

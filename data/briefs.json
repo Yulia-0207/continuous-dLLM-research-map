@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:14:11.667046+00:00",
+  "generated_at": "2026-12-21T07:13:20.852679+00:00",
   "window_days": 30,
   "sources": [
     {
@@ -289,18 +289,6 @@
       "summary": "摘要关键词匹配：连续状态 / 表示、latent 或 flow，以及语言 / 文本生成。请打开原论文核查研究范围和方法。",
       "reason": "新候选论文，尚未纳入已核实论文库；日期为 arXiv updated，非正式发表日期。",
       "systems_signal": false,
-      "review_status": "unreviewed",
-      "source": "arXiv · continuous language diffusion / flow"
-    },
-    {
-      "id": "arxiv:2611.27536",
-      "kind": "paper",
-      "title": "Open CDLM: A Benchmark and Library for Continuous Diffusion Language Models",
-      "url": "https://arxiv.org/abs/2611.27536",
-      "date": "2026-11-20T12:33:19Z",
-      "summary": "摘要关键词匹配：连续状态 / 表示、latent 或 flow，以及语言 / 文本生成。请打开原论文核查研究范围和方法。",
-      "reason": "新候选论文，尚未纳入已核实论文库；日期为 arXiv updated，非正式发表日期。",
-      "systems_signal": true,
       "review_status": "unreviewed",
       "source": "arXiv · continuous language diffusion / flow"
     }

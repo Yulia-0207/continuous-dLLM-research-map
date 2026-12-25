@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:22:58.587786+00:00",
+  "generated_at": "2026-12-25T07:38:21.918693+00:00",
   "window_days": 30,
   "sources": [
     {
@@ -101,11 +101,11 @@
   ],
   "items": [
     {
-      "id": "arxiv:2605.26823",
+      "id": "arxiv:2612.41338",
       "kind": "paper",
-      "title": "Towards Supply Chain World Models: LLM-Driven Knowledge Graph Reasoning for Logically Consistent Synthetic Data Generation",
-      "url": "https://arxiv.org/abs/2605.26823",
-      "date": "2026-12-23T17:40:08Z",
+      "title": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps",
+      "url": "https://arxiv.org/abs/2612.41338",
+      "date": "2026-12-24T17:59:09Z",
       "summary": "摘要关键词匹配：连续状态 / 表示、latent 或 flow，以及语言 / 文本生成。请打开原论文核查研究范围和方法。",
       "reason": "新候选论文，尚未纳入已核实论文库；日期为 arXiv updated，非正式发表日期。",
       "systems_signal": false,
@@ -117,9 +117,33 @@
       "kind": "paper",
       "title": "Continuous Latent Diffusion Language Model",
       "url": "https://arxiv.org/abs/2605.06548",
-      "date": "2026-12-23T10:37:42Z",
+      "date": "2026-12-24T17:20:17Z",
       "summary": "摘要关键词匹配：连续状态 / 表示、latent 或 flow，以及语言 / 文本生成。请打开原论文核查研究范围和方法。",
       "reason": "已收录论文的近期版本线索；日期为 arXiv updated，非正式发表日期。",
+      "systems_signal": false,
+      "review_status": "unreviewed",
+      "source": "arXiv · continuous language diffusion / flow"
+    },
+    {
+      "id": "arxiv:2612.40371",
+      "kind": "paper",
+      "title": "Continuous Diffusion Language Models Can Beat GPTs on Intelligence Tasks",
+      "url": "https://arxiv.org/abs/2612.40371",
+      "date": "2026-12-24T05:45:26Z",
+      "summary": "摘要关键词匹配：连续状态 / 表示、latent 或 flow，以及语言 / 文本生成。请打开原论文核查研究范围和方法。",
+      "reason": "新候选论文，尚未纳入已核实论文库；日期为 arXiv updated，非正式发表日期。",
+      "systems_signal": false,
+      "review_status": "unreviewed",
+      "source": "arXiv · continuous language diffusion / flow"
+    },
+    {
+      "id": "arxiv:2605.26823",
+      "kind": "paper",
+      "title": "Towards Supply Chain World Models: LLM-Driven Knowledge Graph Reasoning for Logically Consistent Synthetic Data Generation",
+      "url": "https://arxiv.org/abs/2605.26823",
+      "date": "2026-12-23T17:40:08Z",
+      "summary": "摘要关键词匹配：连续状态 / 表示、latent 或 flow，以及语言 / 文本生成。请打开原论文核查研究范围和方法。",
+      "reason": "新候选论文，尚未纳入已核实论文库；日期为 arXiv updated，非正式发表日期。",
       "systems_signal": false,
       "review_status": "unreviewed",
       "source": "arXiv · continuous language diffusion / flow"

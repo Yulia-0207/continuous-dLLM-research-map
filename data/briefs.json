@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:38:21.918693+00:00",
+  "generated_at": "2026-12-26T07:13:42.011742+00:00",
   "window_days": 30,
   "sources": [
     {
@@ -24,7 +24,7 @@
       "name": "MananAg007/posterior-refinement",
       "url": "https://github.com/MananAg007/posterior-refinement",
       "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "name": "Shark-NLP/DiffuSeq",
@@ -363,18 +363,6 @@
       "systems_signal": true,
       "review_status": "unreviewed",
       "source": "arXiv · continuous language diffusion / flow"
-    },
-    {
-      "id": "MananAg007/posterior-refinement:commit:1bbe340b92afaf160b50cf699f4e3292dab4a373",
-      "kind": "github",
-      "title": "MananAg007/posterior-refinement · Updating OWT script with Gumbel commit order for Posterior Refinement",
-      "url": "https://github.com/MananAg007/posterior-refinement/commit/1bbe340b92afaf160b50cf699f4e3292dab4a373",
-      "date": "2026-11-25T20:26:22Z",
-      "summary": "Commit：代码活动不等于新论文或已验证的系统改进。",
-      "reason": "监测已收录连续 / 混合论文的官方仓库；单次最多 5 个 release、3 个 commit。",
-      "systems_signal": false,
-      "review_status": "unreviewed",
-      "source": "MananAg007/posterior-refinement"
     }
   ]
 }

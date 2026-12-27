@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:13:42.011742+00:00",
+  "generated_at": "2026-12-27T07:07:43.682282+00:00",
   "window_days": 30,
   "sources": [
     {
@@ -346,18 +346,6 @@
       "title": "Zonkey: A Hierarchical Diffusion Language Model with Differentiable Tokenization and Probabilistic Attention",
       "url": "https://arxiv.org/abs/2601.21768",
       "date": "2026-11-28T06:10:17Z",
-      "summary": "摘要关键词匹配：连续状态 / 表示、latent 或 flow，以及语言 / 文本生成。请打开原论文核查研究范围和方法。",
-      "reason": "新候选论文，尚未纳入已核实论文库；日期为 arXiv updated，非正式发表日期。",
-      "systems_signal": true,
-      "review_status": "unreviewed",
-      "source": "arXiv · continuous language diffusion / flow"
-    },
-    {
-      "id": "arxiv:2611.36479",
-      "kind": "paper",
-      "title": "A Minimal Masked Diffusion Language Model as an Associative Memory",
-      "url": "https://arxiv.org/abs/2611.36479",
-      "date": "2026-11-26T17:57:11Z",
       "summary": "摘要关键词匹配：连续状态 / 表示、latent 或 flow，以及语言 / 文本生成。请打开原论文核查研究范围和方法。",
       "reason": "新候选论文，尚未纳入已核实论文库；日期为 arXiv updated，非正式发表日期。",
       "systems_signal": true,
